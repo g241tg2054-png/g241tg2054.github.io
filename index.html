@@ -1,9 +1,135 @@
-<html>
- <head>
- <title>g241tg2054のportfolio</title>
- </head>
- <body>
- ここが本体です。
- </body>
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>ポートフォリオ — Shimon Yamashita (g241tg2054)</title>
+		<meta name="description" content="Shimon Yamashita — 『自然と機械の有機的な融合』をテーマにグラフィックや映像を制作しています。" />
+		<meta property="og:title" content="Shimon Yamashita — Portfolio" />
+		<meta property="og:description" content="『自然と機械の有機的な融合』をテーマにグラフィックや映像を制作しています。" />
+		<meta property="og:type" content="website" />
+		<link rel="icon" href="/favicon.ico" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<h1 class="logo">Shimon Yamashita</h1>
+				<nav class="site-nav">
+					<ul>
+						<li><a href="#about">About</a></li>
+						<li><a href="#projects">Projects</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
 
+		<main>
+			<section id="hero" class="hero">
+				<div class="container hero-inner">
+					<div class="hero-profile">
+						<!-- simple SVG avatar as placeholder -->
+						<svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true" class="avatar">
+							<defs>
+								<linearGradient id="g1" x1="0" x2="1">
+									<stop offset="0" stop-color="rgba(234,255,0,0.95)" />
+									<stop offset="1" stop-color="rgba(212,255,0,0.85)" />
+								</linearGradient>
+							</defs>
+							<rect rx="16" width="120" height="120" fill="#222" />
+							<circle cx="60" cy="44" r="22" fill="url(#g1)" />
+							<rect x="20" y="78" width="80" height="18" rx="6" fill="#111" opacity="0.6" />
+						</svg>
+					</div>
+					<div class="hero-copy">
+						<h2>Shimon Yamashita</h2>
+						<p class="lead">「自然と機械の有機的な融合」をテーマにグラフィックや映像などを制作しています。</p>
+						<p><a class="btn" href="#projects">プロジェクトを見る</a></p>
+					</div>
+				</div>
+			</section>
+
+			<section id="about" class="section about">
+				<div class="container">
+					<h3>About</h3>
+					<p>私はビジュアルアーティスト／映像作家です。自然のテクスチャや動きと、機械の精緻さを組み合わせた作品制作を行っています。主なスキル: グラフィックデザイン、モーショングラフィックス、プログラミング（Processing / p5.js）</p>
+				</div>
+			</section>
+
+			<section id="projects" class="section projects">
+				<div class="container">
+					<h3>Projects</h3>
+					<div class="grid">
+						<article class="card">
+							<div class="card-image" aria-hidden="true">
+								<!-- decorative SVG placeholder -->
+								<svg width="100%" height="100%" viewBox="0 0 400 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="400" height="200" fill="#111" />
+									<g fill="none" stroke="rgba(234,255,0,0.2)" stroke-width="6">
+										<path d="M0 160 C80 20, 320 20, 400 160" />
+									</g>
+								</svg>
+							</div>
+							<h4>Symbioid — インタラクティブ映像</h4>
+							<p class="muted">自然の動きとアルゴリズム的生成を組み合わせたライブ映像インスタレーション。使用技術: p5.js, TouchDesigner</p>
+							<p><a class="link" href="#">詳細を見る</a></p>
+						</article>
+
+						<article class="card">
+							<div class="card-image" aria-hidden="true">
+								<svg width="100%" height="100%" viewBox="0 0 400 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="400" height="200" fill="#111" />
+									<g fill="none" stroke="rgba(234,255,0,0.16)" stroke-width="4">
+										<circle cx="200" cy="100" r="60" />
+									</g>
+								</svg>
+							</div>
+							<h4>Mechanica — グラフィックシリーズ</h4>
+							<p class="muted">機械的要素を自然素材のテクスチャで覆ったグラフィック作品集。使用技術: Illustrator, Photoshop</p>
+							<p><a class="link" href="#">詳細を見る</a></p>
+						</article>
+
+						<article class="card">
+							<div class="card-image" aria-hidden="true">
+								<svg width="100%" height="100%" viewBox="0 0 400 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="400" height="200" fill="#111" />
+									<g fill="none" stroke="rgba(234,255,0,0.12)" stroke-width="3">
+										<polyline points="0,160 80,40 160,120 240,20 320,140 400,60" />
+									</g>
+								</svg>
+							</div>
+							<h4>Data Flora — データ可視化</h4>
+							<p class="muted">環境データを植物の成長に見立てて視覚化するプロジェクト。使用技術: D3.js, Python</p>
+							<p><a class="link" href="#">詳細を見る</a></p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section id="contact" class="section contact">
+				<div class="container">
+					<h3>Contact</h3>
+					  <p>お問い合わせはメールで: <a href="mailto:g241tg2054@example.com">g241tg2054@example.com</a> または <a href="https://github.com/g241tg2054" target="_blank" rel="noopener">@g241tg2054</a></p>
+					<form class="contact-form" action="#" onsubmit="alert('フォーム送信はデモです。'); return false;">
+						<label>
+							名前
+							<input type="text" name="name" placeholder="お名前" required />
+						</label>
+						<label>
+							メッセージ
+							<textarea name="message" rows="4" placeholder="メッセージ" required></textarea>
+						</label>
+						<button class="btn" type="submit">送信</button>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<small>© Shimon Yamashita (g241tg2054) — Built with ❤️</small>
+			</div>
+		</footer>
+	</body>
 </html>
